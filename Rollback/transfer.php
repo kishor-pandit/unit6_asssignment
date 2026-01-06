@@ -8,6 +8,7 @@ try {
     // STEP 1: Take $50 from User 1
     $conn->query("UPDATE accounts SET balance = balance - 50 WHERE id = 1");
 
+    
     // ---------------------------
     // Check if balance is below 0
     $result = $conn->query("SELECT balance FROM accounts WHERE id = 1");
